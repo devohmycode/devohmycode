@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T13:05:31Z",
+  "generated_at": "2026-11-29T13:27:31Z",
   "login": "devohmycode",
   "name": "OhMyCode",
   "since": "2022",
   "account_created": "2025-11-22",
   "statistics_since": "2025-01-01",
-  "repos": 33,
+  "repos": 34,
   "original_repos": 19,
-  "fork_repos": 14,
+  "fork_repos": 15,
   "archived_repos": 0,
-  "stars": 174,
+  "stars": 173,
   "forks_received": 18,
   "top_repos": [
     {
       "name": "Skills-Atlas",
       "url": "https://github.com/devohmycode/Skills-Atlas",
-      "stars": 56
+      "stars": 55
     },
     {
       "name": "OhMyTermux",
@@ -49,7 +49,7 @@
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5316,
+  "contributions": 5317,
   "commits": 521,
   "years": [
     {
@@ -60,31 +60,31 @@
     },
     {
       "year": 2026,
-      "contributions": 4880,
+      "contributions": 4881,
       "commits": 515,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-10-29",
-    "end": "2026-11-27",
-    "contributions": 239
+    "start": "2026-10-30",
+    "end": "2026-11-28",
+    "contributions": 229
   },
   "active_days": {
-    "start": "2025-11-28",
-    "end": "2026-11-27",
+    "start": "2025-11-29",
+    "end": "2026-11-28",
     "days": 290,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-11-28",
-    "end": "2026-11-27",
+    "start": "2025-11-29",
+    "end": "2026-11-28",
     "current": 0,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-11-28T13:05:31Z",
+    "end": "2026-11-29T13:27:31Z",
     "pull_requests": 92,
     "issues": 13,
     "reviews": 0
@@ -92,15 +92,15 @@
   "additions": 898709,
   "deletions": 464999,
   "line_cache": {
-    "oldest_calculation": "2026-11-22T12:38:32Z",
+    "oldest_calculation": "2026-11-25T14:28:12Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-10-29",
-    "current_date": "2026-11-28",
+    "reference_date": "2026-10-30",
+    "current_date": "2026-11-29",
     "available": true,
     "changes": {
-      "stars": 24,
+      "stars": 23,
       "followers": 2,
       "repos": 5
     }
