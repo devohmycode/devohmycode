@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T15:33:47Z",
+  "generated_at": "2026-12-01T22:42:44Z",
   "login": "devohmycode",
   "name": "OhMyCode",
   "since": "2022",
@@ -49,7 +49,7 @@
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5347,
+  "contributions": 5359,
   "commits": 521,
   "years": [
     {
@@ -60,31 +60,31 @@
     },
     {
       "year": 2026,
-      "contributions": 4911,
+      "contributions": 4923,
       "commits": 515,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-10-31",
-    "end": "2026-11-29",
-    "contributions": 257
+    "start": "2026-11-01",
+    "end": "2026-11-30",
+    "contributions": 247
   },
   "active_days": {
-    "start": "2025-11-30",
-    "end": "2026-11-29",
+    "start": "2025-12-01",
+    "end": "2026-11-30",
     "days": 292,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-11-30",
-    "end": "2026-11-29",
-    "current": 1,
+    "start": "2025-12-01",
+    "end": "2026-11-30",
+    "current": 0,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-11-30T15:33:47Z",
+    "end": "2026-12-01T22:42:44Z",
     "pull_requests": 92,
     "issues": 13,
     "reviews": 0
@@ -96,8 +96,8 @@
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-10-31",
-    "current_date": "2026-11-30",
+    "reference_date": "2026-11-01",
+    "current_date": "2026-12-01",
     "available": true,
     "changes": {
       "stars": 21,
