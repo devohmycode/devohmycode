@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T22:42:44Z",
+  "generated_at": "2026-12-03T03:53:52Z",
   "login": "devohmycode",
-  "name": "OhMyCode",
+  "name": "dcodeur",
   "since": "2022",
   "account_created": "2025-11-22",
   "statistics_since": "2025-01-01",
-  "repos": 34,
-  "original_repos": 19,
+  "repos": 35,
+  "original_repos": 20,
   "fork_repos": 15,
   "archived_repos": 0,
   "stars": 174,
@@ -30,7 +30,7 @@
     }
   ],
   "languages": {
-    "repositories": 19,
+    "repositories": 20,
     "top": [
       {
         "name": "TypeScript",
@@ -45,12 +45,12 @@
         "repos": 3
       }
     ],
-    "other": 4,
+    "other": 5,
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5359,
-  "commits": 521,
+  "contributions": 5365,
+  "commits": 525,
   "years": [
     {
       "year": 2025,
@@ -60,47 +60,47 @@
     },
     {
       "year": 2026,
-      "contributions": 4923,
-      "commits": 515,
+      "contributions": 4929,
+      "commits": 519,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-11-01",
-    "end": "2026-11-30",
-    "contributions": 247
+    "start": "2026-11-03",
+    "end": "2026-12-02",
+    "contributions": 256
   },
   "active_days": {
-    "start": "2025-12-01",
-    "end": "2026-11-30",
+    "start": "2025-12-03",
+    "end": "2026-12-02",
     "days": 292,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-12-01",
-    "end": "2026-11-30",
-    "current": 0,
+    "start": "2025-12-03",
+    "end": "2026-12-02",
+    "current": 2,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-12-01T22:42:44Z",
+    "end": "2026-12-03T03:53:52Z",
     "pull_requests": 92,
     "issues": 13,
     "reviews": 0
   },
-  "additions": 898709,
-  "deletions": 464999,
+  "additions": 901400,
+  "deletions": 465245,
   "line_cache": {
-    "oldest_calculation": "2026-11-25T14:28:12Z",
+    "oldest_calculation": "2026-11-27T13:56:13Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-11-01",
-    "current_date": "2026-12-01",
+    "reference_date": "2026-11-03",
+    "current_date": "2026-12-03",
     "available": true,
     "changes": {
-      "stars": 21,
+      "stars": 20,
       "followers": 2,
       "repos": 5
     }
