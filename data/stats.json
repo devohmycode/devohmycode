@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T05:17:11Z",
+  "generated_at": "2026-12-05T13:25:07Z",
   "login": "devohmycode",
   "name": "dcodeur",
   "since": "2022",
@@ -10,13 +10,13 @@
   "original_repos": 20,
   "fork_repos": 15,
   "archived_repos": 0,
-  "stars": 175,
+  "stars": 176,
   "forks_received": 18,
   "top_repos": [
     {
       "name": "Skills-Atlas",
       "url": "https://github.com/devohmycode/Skills-Atlas",
-      "stars": 55
+      "stars": 56
     },
     {
       "name": "OhMyTermux",
@@ -66,25 +66,25 @@
     }
   ],
   "recent": {
-    "start": "2026-11-04",
-    "end": "2026-12-03",
-    "contributions": 250
+    "start": "2026-11-05",
+    "end": "2026-12-04",
+    "contributions": 244
   },
   "active_days": {
-    "start": "2025-12-04",
-    "end": "2026-12-03",
-    "days": 292,
+    "start": "2025-12-05",
+    "end": "2026-12-04",
+    "days": 291,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-12-04",
-    "end": "2026-12-03",
-    "current": 3,
+    "start": "2025-12-05",
+    "end": "2026-12-04",
+    "current": 0,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-12-04T05:17:11Z",
+    "end": "2026-12-05T13:25:07Z",
     "pull_requests": 92,
     "issues": 13,
     "reviews": 0
@@ -92,12 +92,12 @@
   "additions": 901400,
   "deletions": 465245,
   "line_cache": {
-    "oldest_calculation": "2026-11-27T13:56:13Z",
+    "oldest_calculation": "2026-11-29T13:27:31Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-11-04",
-    "current_date": "2026-12-04",
+    "reference_date": "2026-11-05",
+    "current_date": "2026-12-05",
     "available": true,
     "changes": {
       "stars": 21,
