@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T13:25:07Z",
+  "generated_at": "2026-12-06T13:35:31Z",
   "login": "devohmycode",
   "name": "dcodeur",
   "since": "2022",
   "account_created": "2025-11-22",
   "statistics_since": "2025-01-01",
-  "repos": 35,
-  "original_repos": 20,
+  "repos": 36,
+  "original_repos": 21,
   "fork_repos": 15,
   "archived_repos": 0,
-  "stars": 176,
+  "stars": 178,
   "forks_received": 18,
   "top_repos": [
     {
       "name": "Skills-Atlas",
       "url": "https://github.com/devohmycode/Skills-Atlas",
-      "stars": 56
+      "stars": 57
     },
     {
       "name": "OhMyTermux",
       "url": "https://github.com/devohmycode/OhMyTermux",
-      "stars": 47
+      "stars": 48
     },
     {
       "name": "SuperFlux",
@@ -30,11 +30,11 @@
     }
   ],
   "languages": {
-    "repositories": 20,
+    "repositories": 21,
     "top": [
       {
         "name": "TypeScript",
-        "repos": 8
+        "repos": 9
       },
       {
         "name": "C#",
@@ -49,8 +49,8 @@
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5366,
-  "commits": 525,
+  "contributions": 5416,
+  "commits": 559,
   "years": [
     {
       "year": 2025,
@@ -60,49 +60,49 @@
     },
     {
       "year": 2026,
-      "contributions": 4930,
-      "commits": 519,
+      "contributions": 4980,
+      "commits": 553,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-11-05",
-    "end": "2026-12-04",
-    "contributions": 244
+    "start": "2026-11-06",
+    "end": "2026-12-05",
+    "contributions": 229
   },
   "active_days": {
-    "start": "2025-12-05",
-    "end": "2026-12-04",
+    "start": "2025-12-06",
+    "end": "2026-12-05",
     "days": 291,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-12-05",
-    "end": "2026-12-04",
-    "current": 0,
+    "start": "2025-12-06",
+    "end": "2026-12-05",
+    "current": 1,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-12-05T13:25:07Z",
-    "pull_requests": 92,
-    "issues": 13,
+    "end": "2026-12-06T13:35:31Z",
+    "pull_requests": 103,
+    "issues": 14,
     "reviews": 0
   },
-  "additions": 901400,
-  "deletions": 465245,
+  "additions": 1441741,
+  "deletions": 467650,
   "line_cache": {
-    "oldest_calculation": "2026-11-29T13:27:31Z",
+    "oldest_calculation": "2026-12-03T03:53:52Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-11-05",
-    "current_date": "2026-12-05",
+    "reference_date": "2026-11-06",
+    "current_date": "2026-12-06",
     "available": true,
     "changes": {
-      "stars": 21,
+      "stars": 23,
       "followers": 2,
-      "repos": 5
+      "repos": 6
     }
   }
 }
