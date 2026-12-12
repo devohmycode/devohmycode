@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T20:57:55Z",
+  "generated_at": "2026-12-12T19:43:39Z",
   "login": "devohmycode",
   "name": "dcodeur",
   "since": "2022",
   "account_created": "2025-11-22",
   "statistics_since": "2025-01-01",
-  "repos": 42,
-  "original_repos": 24,
+  "repos": 43,
+  "original_repos": 25,
   "fork_repos": 18,
   "archived_repos": 0,
   "stars": 179,
@@ -30,15 +30,15 @@
     }
   ],
   "languages": {
-    "repositories": 24,
+    "repositories": 25,
     "top": [
       {
-        "name": "TypeScript",
+        "name": "Python",
         "repos": 8
       },
       {
-        "name": "Python",
-        "repos": 7
+        "name": "TypeScript",
+        "repos": 8
       },
       {
         "name": "C#",
@@ -49,8 +49,8 @@
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5658,
-  "commits": 716,
+  "contributions": 5719,
+  "commits": 757,
   "years": [
     {
       "year": 2025,
@@ -60,49 +60,49 @@
     },
     {
       "year": 2026,
-      "contributions": 5222,
-      "commits": 710,
+      "contributions": 5283,
+      "commits": 751,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-11-11",
-    "end": "2026-12-10",
-    "contributions": 428
+    "start": "2026-11-12",
+    "end": "2026-12-11",
+    "contributions": 472
   },
   "active_days": {
-    "start": "2025-12-11",
-    "end": "2026-12-10",
+    "start": "2025-12-12",
+    "end": "2026-12-11",
     "days": 292,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-12-11",
-    "end": "2026-12-10",
-    "current": 10,
+    "start": "2025-12-12",
+    "end": "2026-12-11",
+    "current": 11,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-12-11T20:57:55Z",
-    "pull_requests": 149,
+    "end": "2026-12-12T19:43:39Z",
+    "pull_requests": 168,
     "issues": 14,
     "reviews": 0
   },
-  "additions": 2072062,
-  "deletions": 551297,
+  "additions": 2145615,
+  "deletions": 558013,
   "line_cache": {
-    "oldest_calculation": "2026-12-05T13:25:07Z",
+    "oldest_calculation": "2026-12-06T13:35:31Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-11-11",
-    "current_date": "2026-12-11",
+    "reference_date": "2026-11-12",
+    "current_date": "2026-12-12",
     "available": true,
     "changes": {
-      "stars": 18,
+      "stars": 17,
       "followers": 1,
-      "repos": 11
+      "repos": 12
     }
   }
 }
