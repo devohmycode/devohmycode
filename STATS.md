@@ -1,25 +1,25 @@
 # GitHub statistics — dcodeur
 
-Generated on 2026-12-14T20:58:28Z (UTC) from public data of [github.com/devohmycode](https://github.com/devohmycode). Daily windows end on 2026-12-13, the day before collection; the collection day is never counted. These figures describe activity, not quality, productivity or expertise. Raw values: [data/stats.json](data/stats.json).
+Generated on 2026-12-16T00:26:31Z (UTC) from public data of [github.com/devohmycode](https://github.com/devohmycode). Daily windows end on 2026-12-15, the day before collection; the collection day is never counted. These figures describe activity, not quality, productivity or expertise. Raw values: [data/stats.json](data/stats.json).
 
 ## Overview
 
 | Statistic | Value | Period | Source |
 | --- | ---: | --- | --- |
-| Public repositories | 43 | 2026-12-14 | REST, owned public repositories |
-| Original repositories (not forks) | 25 | 2026-12-14 | REST |
-| Forks owned | 18 | 2026-12-14 | REST |
-| Archived original repositories | 0 | 2026-12-14 | REST, included in originals |
-| Stars on original repositories | 179 | 2026-12-14 | REST |
-| Forks received by original repositories | 18 | 2026-12-14 | REST |
-| Followers | 18 | 2026-12-14 | REST |
-| Contributions | 5,791 | 2025-01-01 to 2026-12-14 | Public contribution calendar |
-| Commits | 794 | 2025-01-01 to 2026-12-14 | GraphQL, public repositories |
+| Public repositories | 43 | 2026-12-16 | REST, owned public repositories |
+| Original repositories (not forks) | 25 | 2026-12-16 | REST |
+| Forks owned | 18 | 2026-12-16 | REST |
+| Archived original repositories | 0 | 2026-12-16 | REST, included in originals |
+| Stars on original repositories | 180 | 2026-12-16 | REST |
+| Forks received by original repositories | 18 | 2026-12-16 | REST |
+| Followers | 18 | 2026-12-16 | REST |
+| Contributions | 5,791 | 2025-01-01 to 2026-12-16 | Public contribution calendar |
+| Commits | 794 | 2025-01-01 to 2026-12-16 | GraphQL, public repositories |
 | Net line changes | 1,662,925 | Full history | GraphQL, default branches of original repositories |
 
 ## Popular projects
 
-1. [Skills-Atlas](https://github.com/devohmycode/Skills-Atlas) — 57 stars
+1. [Skills-Atlas](https://github.com/devohmycode/Skills-Atlas) — 58 stars
 2. [OhMyTermux](https://github.com/devohmycode/OhMyTermux) — 48 stars
 3. [SuperFlux](https://github.com/devohmycode/SuperFlux) — 24 stars
 
@@ -49,16 +49,16 @@ Contributions come from the public calendar, which can include anonymous private
 
 ## Recent activity
 
-- **Contributions, last 30 days** (2026-11-14 to 2026-12-13): 552
-- **Active days, last 365 days** (2025-12-14 to 2026-12-13): 292 of 365 (80%)
-- **Current streak** (ending 2026-12-13): 13 days
-- **Longest streak within 2025-12-14 to 2026-12-13**: 90 days (this window only, not an all-time record)
+- **Contributions, last 30 days** (2026-11-16 to 2026-12-15): 548
+- **Active days, last 365 days** (2025-12-16 to 2026-12-15): 291 of 365 (80%)
+- **Current streak** (ending 2026-12-15): 0 days
+- **Longest streak within 2025-12-16 to 2026-12-15**: 90 days (this window only, not an all-time record)
 
 An active day has at least one contribution in the public calendar.
 
 ## Collaboration in 2026
 
-From 2026-01-01 to 2026-12-14T20:58:28Z, on public repositories, including those of other owners:
+From 2026-01-01 to 2026-12-16T00:26:31Z, on public repositories, including those of other owners:
 
 - **Pull requests opened:** 191 (whatever their current state)
 - **Issues opened:** 14 (whatever their current state)
@@ -66,11 +66,11 @@ From 2026-01-01 to 2026-12-14T20:58:28Z, on public repositories, including those
 
 ## Changes over 30 days
 
-Change in each total between 2026-11-14 and 2026-12-14. These are changes in stock, not counts of new stars, followers or repositories.
+Change in each total between 2026-11-16 and 2026-12-16. These are changes in stock, not counts of new stars, followers or repositories.
 
 | Total | Change |
 | --- | ---: |
-| Stars | +14 |
+| Stars | +15 |
 | Followers | +1 |
 | Public repositories | +12 |
 
