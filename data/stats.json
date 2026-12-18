@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T11:00:04Z",
+  "generated_at": "2026-12-18T10:36:50Z",
   "login": "devohmycode",
   "name": "dcodeur",
   "since": "2022",
@@ -10,13 +10,13 @@
   "original_repos": 27,
   "fork_repos": 20,
   "archived_repos": 0,
-  "stars": 180,
+  "stars": 184,
   "forks_received": 18,
   "top_repos": [
     {
       "name": "Skills-Atlas",
       "url": "https://github.com/devohmycode/Skills-Atlas",
-      "stars": 58
+      "stars": 61
     },
     {
       "name": "OhMyTermux",
@@ -26,7 +26,7 @@
     {
       "name": "SuperFlux",
       "url": "https://github.com/devohmycode/SuperFlux",
-      "stars": 24
+      "stars": 25
     }
   ],
   "languages": {
@@ -49,8 +49,8 @@
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5800,
-  "commits": 799,
+  "contributions": 5826,
+  "commits": 811,
   "years": [
     {
       "year": 2025,
@@ -60,47 +60,47 @@
     },
     {
       "year": 2026,
-      "contributions": 5364,
-      "commits": 793,
+      "contributions": 5390,
+      "commits": 805,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-11-17",
-    "end": "2026-12-16",
-    "contributions": 545
+    "start": "2026-11-18",
+    "end": "2026-12-17",
+    "contributions": 550
   },
   "active_days": {
-    "start": "2025-12-17",
-    "end": "2026-12-16",
+    "start": "2025-12-18",
+    "end": "2026-12-17",
     "days": 291,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-12-17",
-    "end": "2026-12-16",
-    "current": 1,
+    "start": "2025-12-18",
+    "end": "2026-12-17",
+    "current": 2,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-12-17T11:00:04Z",
-    "pull_requests": 191,
+    "end": "2026-12-18T10:36:50Z",
+    "pull_requests": 194,
     "issues": 14,
     "reviews": 0
   },
-  "additions": 2270297,
-  "deletions": 567299,
+  "additions": 2339286,
+  "deletions": 572384,
   "line_cache": {
-    "oldest_calculation": "2026-12-10T19:46:26Z",
+    "oldest_calculation": "2026-12-11T20:57:55Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-11-17",
-    "current_date": "2026-12-17",
+    "reference_date": "2026-11-18",
+    "current_date": "2026-12-18",
     "available": true,
     "changes": {
-      "stars": 15,
+      "stars": 18,
       "followers": 1,
       "repos": 16
     }
