@@ -1,21 +1,21 @@
 # GitHub statistics — dcodeur
 
-Generated on 2026-12-20T10:11:36Z (UTC) from public data of [github.com/devohmycode](https://github.com/devohmycode). Daily windows end on 2026-12-19, the day before collection; the collection day is never counted. These figures describe activity, not quality, productivity or expertise. Raw values: [data/stats.json](data/stats.json).
+Generated on 2026-12-21T11:54:37Z (UTC) from public data of [github.com/devohmycode](https://github.com/devohmycode). Daily windows end on 2026-12-20, the day before collection; the collection day is never counted. These figures describe activity, not quality, productivity or expertise. Raw values: [data/stats.json](data/stats.json).
 
 ## Overview
 
 | Statistic | Value | Period | Source |
 | --- | ---: | --- | --- |
-| Public repositories | 42 | 2026-12-20 | REST, owned public repositories |
-| Original repositories (not forks) | 25 | 2026-12-20 | REST |
-| Forks owned | 17 | 2026-12-20 | REST |
-| Archived original repositories | 0 | 2026-12-20 | REST, included in originals |
-| Stars on original repositories | 184 | 2026-12-20 | REST |
-| Forks received by original repositories | 18 | 2026-12-20 | REST |
-| Followers | 18 | 2026-12-20 | REST |
-| Contributions | 5,855 | 2025-01-01 to 2026-12-20 | Public contribution calendar |
-| Commits | 809 | 2025-01-01 to 2026-12-20 | GraphQL, public repositories |
-| Net line changes | 1,557,237 | Full history | GraphQL, default branches of original repositories |
+| Public repositories | 44 | 2026-12-21 | REST, owned public repositories |
+| Original repositories (not forks) | 27 | 2026-12-21 | REST |
+| Forks owned | 17 | 2026-12-21 | REST |
+| Archived original repositories | 0 | 2026-12-21 | REST, included in originals |
+| Stars on original repositories | 184 | 2026-12-21 | REST |
+| Forks received by original repositories | 18 | 2026-12-21 | REST |
+| Followers | 18 | 2026-12-21 | REST |
+| Contributions | 5,871 | 2025-01-01 to 2026-12-21 | Public contribution calendar |
+| Commits | 821 | 2025-01-01 to 2026-12-21 | GraphQL, public repositories |
+| Net line changes | 1,594,393 | Full history | GraphQL, default branches of original repositories |
 
 ## Popular projects
 
@@ -29,10 +29,10 @@ Original public repositories ranked by stars, then name.
 
 | Language | Repositories | Share |
 | --- | ---: | ---: |
-| Python | 8 | 32% |
-| TypeScript | 8 | 32% |
-| C\# | 3 | 12% |
-| Other | 5 | 20% |
+| Python | 9 | 33% |
+| TypeScript | 8 | 30% |
+| C\# | 3 | 11% |
+| Other | 6 | 22% |
 | Not specified | 1 | 4% |
 
 Share of original public repositories, archives included, by the primary language GitHub detects. It counts repositories, not lines, time spent or expertise.
@@ -42,47 +42,47 @@ Share of original public repositories, archives included, by the primary languag
 | Year | Contributions | Commits | Status |
 | --- | ---: | ---: | --- |
 | 2025 | 436 | 6 | complete |
-| 2026 | 5,419 | 803 | in progress |
-| **Total** | **5,855** | **809** | |
+| 2026 | 5,435 | 815 | in progress |
+| **Total** | **5,871** | **821** | |
 
 Contributions come from the public calendar, which can include anonymous private counts the user chose to share. Commits only count public repositories. The two columns have different scopes; a year in progress is not comparable with a complete year.
 
 ## Recent activity
 
-- **Contributions, last 30 days** (2026-11-20 to 2026-12-19): 567
-- **Active days, last 365 days** (2025-12-20 to 2026-12-19): 291 of 365 (80%)
-- **Current streak** (ending 2026-12-19): 4 days
-- **Longest streak within 2025-12-20 to 2026-12-19**: 90 days (this window only, not an all-time record)
+- **Contributions, last 30 days** (2026-11-21 to 2026-12-20): 580
+- **Active days, last 365 days** (2025-12-21 to 2026-12-20): 291 of 365 (80%)
+- **Current streak** (ending 2026-12-20): 5 days
+- **Longest streak within 2025-12-21 to 2026-12-20**: 90 days (this window only, not an all-time record)
 
 An active day has at least one contribution in the public calendar.
 
 ## Collaboration in 2026
 
-From 2026-01-01 to 2026-12-20T10:11:36Z, on public repositories, including those of other owners:
+From 2026-01-01 to 2026-12-21T11:54:37Z, on public repositories, including those of other owners:
 
-- **Pull requests opened:** 201 (whatever their current state)
+- **Pull requests opened:** 202 (whatever their current state)
 - **Issues opened:** 14 (whatever their current state)
 - **Pull request review contributions:** 0 (as counted by GitHub; not a number of distinct or merged pull requests)
 
 ## Changes over 30 days
 
-Change in each total between 2026-11-20 and 2026-12-20. These are changes in stock, not counts of new stars, followers or repositories.
+Change in each total between 2026-11-21 and 2026-12-21. These are changes in stock, not counts of new stars, followers or repositories.
 
 | Total | Change |
 | --- | ---: |
-| Stars | +10 |
+| Stars | +11 |
 | Followers | +0 |
-| Public repositories | +11 |
+| Public repositories | +12 |
 
 ## Line changes
 
-- **Added:** 2,129,791
-- **Deleted:** 572,554
-- **Net:** 1,557,237
+- **Added:** 2,167,357
+- **Deleted:** 572,964
+- **Net:** 1,594,393
 
 Additions and deletions of the account's authored commits on the default branches of original public repositories, over their whole history. They include text and documentation and do not measure the code currently present.
 
-Per-repository totals are cached while the branch head is unchanged. The oldest calculation used dates from 2026-12-13T19:09:49Z; a reattribution of old commits can take up to 7 days to appear.
+Per-repository totals are cached while the branch head is unchanged. The oldest calculation used dates from 2026-12-14T20:58:28Z; a reattribution of old commits can take up to 7 days to appear.
 
 ## Definitions and limits
 
