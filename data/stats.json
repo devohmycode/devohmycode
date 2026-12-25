@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:34:37Z",
+  "generated_at": "2026-12-25T11:35:29Z",
   "login": "devohmycode",
   "name": "dcodeur",
   "since": "2022",
@@ -49,8 +49,8 @@
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5902,
-  "commits": 831,
+  "contributions": 5940,
+  "commits": 851,
   "years": [
     {
       "year": 2025,
@@ -60,49 +60,49 @@
     },
     {
       "year": 2026,
-      "contributions": 5466,
-      "commits": 825,
+      "contributions": 5504,
+      "commits": 845,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-11-24",
-    "end": "2026-12-23",
-    "contributions": 602
+    "start": "2026-11-25",
+    "end": "2026-12-24",
+    "contributions": 636
   },
   "active_days": {
-    "start": "2025-12-24",
-    "end": "2026-12-23",
+    "start": "2025-12-25",
+    "end": "2026-12-24",
     "days": 291,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-12-24",
-    "end": "2026-12-23",
-    "current": 8,
+    "start": "2025-12-25",
+    "end": "2026-12-24",
+    "current": 9,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-12-24T11:34:37Z",
-    "pull_requests": 205,
+    "end": "2026-12-25T11:35:29Z",
+    "pull_requests": 212,
     "issues": 14,
     "reviews": 0
   },
-  "additions": 2171794,
-  "deletions": 573651,
+  "additions": 2180628,
+  "deletions": 576072,
   "line_cache": {
-    "oldest_calculation": "2026-12-18T10:36:50Z",
+    "oldest_calculation": "2026-12-19T10:06:04Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-11-24",
-    "current_date": "2026-12-24",
+    "reference_date": "2026-11-25",
+    "current_date": "2026-12-25",
     "available": true,
     "changes": {
       "stars": 10,
       "followers": 0,
-      "repos": 12
+      "repos": 11
     }
   }
 }
