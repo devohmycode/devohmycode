@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T11:35:29Z",
+  "generated_at": "2026-12-26T11:00:57Z",
   "login": "devohmycode",
   "name": "dcodeur",
   "since": "2022",
@@ -10,13 +10,13 @@
   "original_repos": 27,
   "fork_repos": 17,
   "archived_repos": 0,
-  "stars": 184,
+  "stars": 185,
   "forks_received": 18,
   "top_repos": [
     {
       "name": "Skills-Atlas",
       "url": "https://github.com/devohmycode/Skills-Atlas",
-      "stars": 61
+      "stars": 62
     },
     {
       "name": "OhMyTermux",
@@ -49,8 +49,8 @@
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5940,
-  "commits": 851,
+  "contributions": 5954,
+  "commits": 863,
   "years": [
     {
       "year": 2025,
@@ -60,47 +60,47 @@
     },
     {
       "year": 2026,
-      "contributions": 5504,
-      "commits": 845,
+      "contributions": 5518,
+      "commits": 857,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-11-25",
-    "end": "2026-12-24",
-    "contributions": 636
+    "start": "2026-11-26",
+    "end": "2026-12-25",
+    "contributions": 638
   },
   "active_days": {
-    "start": "2025-12-25",
-    "end": "2026-12-24",
+    "start": "2025-12-26",
+    "end": "2026-12-25",
     "days": 291,
     "window_days": 365
   },
   "streaks": {
-    "start": "2025-12-25",
-    "end": "2026-12-24",
-    "current": 9,
+    "start": "2025-12-26",
+    "end": "2026-12-25",
+    "current": 10,
     "longest": 90
   },
   "collaboration": {
     "start": "2026-01-01",
-    "end": "2026-12-25T11:35:29Z",
-    "pull_requests": 212,
+    "end": "2026-12-26T11:00:57Z",
+    "pull_requests": 214,
     "issues": 14,
     "reviews": 0
   },
-  "additions": 2180628,
-  "deletions": 576072,
+  "additions": 2185723,
+  "deletions": 576709,
   "line_cache": {
-    "oldest_calculation": "2026-12-19T10:06:04Z",
+    "oldest_calculation": "2026-12-20T10:11:36Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-11-25",
-    "current_date": "2026-12-25",
+    "reference_date": "2026-11-26",
+    "current_date": "2026-12-26",
     "available": true,
     "changes": {
-      "stars": 10,
+      "stars": 11,
       "followers": 0,
       "repos": 11
     }
