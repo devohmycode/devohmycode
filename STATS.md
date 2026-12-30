@@ -1,20 +1,20 @@
 # GitHub statistics — dcodeur
 
-Generated on 2026-12-29T12:39:24Z (UTC) from public data of [github.com/devohmycode](https://github.com/devohmycode). Daily windows end on 2026-12-28, the day before collection; the collection day is never counted. These figures describe activity, not quality, productivity or expertise. Raw values: [data/stats.json](data/stats.json).
+Generated on 2026-12-30T11:56:08Z (UTC) from public data of [github.com/devohmycode](https://github.com/devohmycode). Daily windows end on 2026-12-29, the day before collection; the collection day is never counted. These figures describe activity, not quality, productivity or expertise. Raw values: [data/stats.json](data/stats.json).
 
 ## Overview
 
 | Statistic | Value | Period | Source |
 | --- | ---: | --- | --- |
-| Public repositories | 44 | 2026-12-29 | REST, owned public repositories |
-| Original repositories (not forks) | 27 | 2026-12-29 | REST |
-| Forks owned | 17 | 2026-12-29 | REST |
-| Archived original repositories | 0 | 2026-12-29 | REST, included in originals |
-| Stars on original repositories | 187 | 2026-12-29 | REST |
-| Forks received by original repositories | 19 | 2026-12-29 | REST |
-| Followers | 18 | 2026-12-29 | REST |
-| Contributions | 5,969 | 2025-01-01 to 2026-12-29 | Public contribution calendar |
-| Commits | 870 | 2025-01-01 to 2026-12-29 | GraphQL, public repositories |
+| Public repositories | 44 | 2026-12-30 | REST, owned public repositories |
+| Original repositories (not forks) | 27 | 2026-12-30 | REST |
+| Forks owned | 17 | 2026-12-30 | REST |
+| Archived original repositories | 0 | 2026-12-30 | REST, included in originals |
+| Stars on original repositories | 187 | 2026-12-30 | REST |
+| Forks received by original repositories | 19 | 2026-12-30 | REST |
+| Followers | 18 | 2026-12-30 | REST |
+| Contributions | 5,976 | 2025-01-01 to 2026-12-30 | Public contribution calendar |
+| Commits | 870 | 2025-01-01 to 2026-12-30 | GraphQL, public repositories |
 | Net line changes | 1,612,506 | Full history | GraphQL, default branches of original repositories |
 
 ## Popular projects
@@ -42,23 +42,23 @@ Share of original public repositories, archives included, by the primary languag
 | Year | Contributions | Commits | Status |
 | --- | ---: | ---: | --- |
 | 2025 | 436 | 6 | complete |
-| 2026 | 5,533 | 864 | in progress |
-| **Total** | **5,969** | **870** | |
+| 2026 | 5,540 | 864 | in progress |
+| **Total** | **5,976** | **870** | |
 
 Contributions come from the public calendar, which can include anonymous private counts the user chose to share. Commits only count public repositories. The two columns have different scopes; a year in progress is not comparable with a complete year.
 
 ## Recent activity
 
-- **Contributions, last 30 days** (2026-11-29 to 2026-12-28): 657
-- **Active days, last 365 days** (2025-12-29 to 2026-12-28): 290 of 365 (79%)
-- **Current streak** (ending 2026-12-28): 1 day
-- **Longest streak within 2025-12-29 to 2026-12-28**: 90 days (this window only, not an all-time record)
+- **Contributions, last 30 days** (2026-11-30 to 2026-12-29): 630
+- **Active days, last 365 days** (2025-12-30 to 2026-12-29): 289 of 365 (79%)
+- **Current streak** (ending 2026-12-29): 0 days
+- **Longest streak within 2025-12-30 to 2026-12-29**: 90 days (this window only, not an all-time record)
 
 An active day has at least one contribution in the public calendar.
 
 ## Collaboration in 2026
 
-From 2026-01-01 to 2026-12-29T12:39:24Z, on public repositories, including those of other owners:
+From 2026-01-01 to 2026-12-30T11:56:08Z, on public repositories, including those of other owners:
 
 - **Pull requests opened:** 216 (whatever their current state)
 - **Issues opened:** 14 (whatever their current state)
@@ -66,11 +66,11 @@ From 2026-01-01 to 2026-12-29T12:39:24Z, on public repositories, including those
 
 ## Changes over 30 days
 
-Change in each total between 2026-11-29 and 2026-12-29. These are changes in stock, not counts of new stars, followers or repositories.
+Change in each total between 2026-11-30 and 2026-12-30. These are changes in stock, not counts of new stars, followers or repositories.
 
 | Total | Change |
 | --- | ---: |
-| Stars | +14 |
+| Stars | +13 |
 | Followers | +0 |
 | Public repositories | +10 |
 
