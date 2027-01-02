@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:52:55Z",
+  "generated_at": "2027-01-02T11:32:33Z",
   "login": "devohmycode",
   "name": "dcodeur",
   "since": "2022",
   "account_created": "2025-11-22",
   "statistics_since": "2025-01-01",
-  "repos": 44,
+  "repos": 49,
   "original_repos": 27,
-  "fork_repos": 17,
+  "fork_repos": 22,
   "archived_repos": 0,
-  "stars": 189,
+  "stars": 190,
   "forks_received": 19,
   "top_repos": [
     {
       "name": "Skills-Atlas",
       "url": "https://github.com/devohmycode/Skills-Atlas",
-      "stars": 64
+      "stars": 65
     },
     {
       "name": "OhMyTermux",
@@ -49,7 +49,7 @@
     "unspecified": 1
   },
   "followers": 18,
-  "contributions": 5978,
+  "contributions": 5984,
   "commits": 870,
   "years": [
     {
@@ -66,31 +66,31 @@
     },
     {
       "year": 2027,
-      "contributions": 0,
+      "contributions": 6,
       "commits": 0,
       "complete": false
     }
   ],
   "recent": {
-    "start": "2026-12-02",
-    "end": "2026-12-31",
-    "contributions": 615
+    "start": "2026-12-03",
+    "end": "2027-01-01",
+    "contributions": 614
   },
   "active_days": {
-    "start": "2026-01-01",
-    "end": "2026-12-31",
+    "start": "2026-01-02",
+    "end": "2027-01-01",
     "days": 289,
     "window_days": 365
   },
   "streaks": {
-    "start": "2026-01-01",
-    "end": "2026-12-31",
-    "current": 2,
+    "start": "2026-01-02",
+    "end": "2027-01-01",
+    "current": 3,
     "longest": 90
   },
   "collaboration": {
     "start": "2027-01-01",
-    "end": "2027-01-01T12:52:55Z",
+    "end": "2027-01-02T11:32:33Z",
     "pull_requests": 0,
     "issues": 0,
     "reviews": 0
@@ -98,12 +98,17 @@
   "additions": 2190166,
   "deletions": 577660,
   "line_cache": {
-    "oldest_calculation": "2026-12-26T11:00:57Z",
+    "oldest_calculation": "2026-12-27T11:12:26Z",
     "max_age_days": 7
   },
   "trend": {
-    "reference_date": "2026-12-02",
-    "current_date": "2027-01-01",
-    "available": false
+    "reference_date": "2026-12-03",
+    "current_date": "2027-01-02",
+    "available": true,
+    "changes": {
+      "stars": 16,
+      "followers": 0,
+      "repos": 14
+    }
   }
 }
